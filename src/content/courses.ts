@@ -35,9 +35,13 @@ export const courses: Course[] = [
     ageRange: "Általános iskolás korú gyerekeknek",
     duration: "2 nap (hétvége)",
     dates: [
-      { date: "2026. október 17-18.", location: "Budapest VI. kerület" },
-      { date: "2026. november 7-8.", location: "Keszthely" },
-      { date: "2026. december 12-13.", location: "Budapest VI. kerület" },
+      { date: "2027. január 23-24.", location: "Keszthely" },
+      { date: "2027. február 27-28.", location: "Budapest VI. kerület" },
+      { date: "2027. március 20-21.", location: "Budapest VI. kerület" },
+      { date: "2027. április 17-18.", location: "Keszthely" },
+      { date: "2027. május 8-9.", location: "Budapest VI. kerület" },
+      { date: "2027. június 12-13.", location: "Budapest VI. kerület" },
+      { date: "2027. június 26-27.", location: "Keszthely" },
     ],
     grades: [
       "1. osztályos", "2. osztályos", "3. osztályos", "4. osztályos",
@@ -57,7 +61,8 @@ export const courses: Course[] = [
     ageRange: "10-18 év (felső tagozat és középiskola)",
     duration: "1 nap",
     dates: [
-      { date: "2026. október 10.", location: "Keszthely" },
+      { date: "2027. február 13.", location: "Online" },
+      { date: "2027. április 10.", location: "Online" },
     ],
     grades: [
       "5. osztályos", "6. osztályos", "7. osztályos", "8. osztályos",

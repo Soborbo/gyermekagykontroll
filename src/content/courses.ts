@@ -39,7 +39,7 @@ export const courses: Course[] = [
       { date: "2027. február 27-28.", location: "Budapest VI. kerület" },
       { date: "2027. március 20-21.", location: "Budapest VI. kerület" },
       { date: "2027. április 17-18.", location: "Keszthely" },
-      { date: "2027. május 8-9.", location: "Budapest VI. kerület" },
+      { date: "2027. május 15-16.", location: "Budapest VI. kerület" },
       { date: "2027. június 12-13.", location: "Budapest VI. kerület" },
       { date: "2027. június 26-27.", location: "Keszthely" },
     ],
